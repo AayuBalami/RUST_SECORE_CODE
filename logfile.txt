@@ -1,0 +1,11 @@
+[1754815432] Error: source file not found
+[1754815487] Performed backup of sample.txt
+[1754815545] Deleted file sample.txt.bak
+[1754815579] Error: backup file not found
+[1754815607] Performed backup of sample.txt
+[1754815703] Performed backup of sample.txt
+[1754815747] Deleted file sample.txt.bak
+[1754815774] Error: backup file not found
+[1754815790] Error: backup file not found
+[1754816676] Error: source file not found
+[1754816700] Performed backup of data.txt
